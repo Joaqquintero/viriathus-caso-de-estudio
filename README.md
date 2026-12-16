@@ -1,4 +1,4 @@
-# Viriathus · Sistema de gestión para una tienda de antigüedades
+# Viriathus · Sistema de gestión para tienda de antigüedades
 
 > Sistema completo, diseñado y desarrollado por mí de punta a punta, que usa a diario el equipo de **Viriathus · Objetos con historia**, una tienda de antigüedades y objetos de diseño en la Ciudad de México. Reemplazó planillas de Excel, papel y procesos a mano por una **página de gestión** y una **app instalable** que comparten la misma base de datos y se sincronizan con la **tienda en línea (Shopify)**.
 
