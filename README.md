@@ -200,8 +200,6 @@ El sistema está en producción y es propiedad de la empresa, así que este caso
 - **Precios, costos, márgenes y fórmulas de cálculo** del negocio.
 - **Estructura detallada de la base de datos.**
 
-Si querés ver partes concretas del código o una demo en vivo, puedo mostrarlas en una llamada.
-
 ---
 
 ## Sobre mí
